@@ -1,0 +1,10 @@
+{
+  "name": "Nightly tests",
+  "schedule": "0 2 * * *",
+  "projectId": 1,
+  "prompt": "Run the test suite. If anything fails, find the root cause and fix it with the smallest safe change, then run the tests again. Do not change unrelated code.",
+  "backfill": true,
+  "retryOnFail": 1,
+  "startsAt": null,
+  "endsAt": null
+}

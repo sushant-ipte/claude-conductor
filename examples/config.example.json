@@ -1,0 +1,27 @@
+{
+  "host": "127.0.0.1",
+  "port": 7878,
+  "projectRoots": ["~/code"],
+  "globalWorkspace": "~/.claude-conductor/workspace",
+  "settings": {
+    "cpu_throttle": 75,
+    "cpu_suspend": 88,
+    "cpu_resume": 60,
+    "mem_throttle": 85,
+    "mem_suspend": 92,
+    "checkpoint_after_sec": 30,
+    "self_kill_sustained_sec": 120,
+    "emulator_reaper": 1,
+    "emulator_max_cores": 4,
+    "emulator_idle_grace_sec": 600,
+    "retention_days": 14,
+    "cron_backfill_max": 14,
+    "max_retries": 3,
+    "retry_backoff_sec": 30,
+    "inhibit_sleep": 0,
+    "claude_model": "",
+    "standing_rules": [
+      "Run the project's test suite before you finish and report the result."
+    ]
+  }
+}
